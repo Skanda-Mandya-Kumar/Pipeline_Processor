@@ -1,0 +1,1 @@
+Unit benches exercise ALU, forwarding priority, hazard detection, immediate extraction, load extension and store masks. Integration programs exercise arithmetic dependencies, load-use stalls, loops, wrong-path store suppression, jumps, subword accesses, illegal instructions and misalignment. Run make test. Directed tests are not exhaustive ISA compliance verification.
