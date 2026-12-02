@@ -1,0 +1,1 @@
+No privileged ISA, CSR, interrupts, compressed instructions, multiplication, division, caches or dynamic prediction. ECALL/EBREAK terminate execution rather than entering a trap handler. The core assumes zero-wait-state memory. FPGA timing and physical operation remain unverified.
