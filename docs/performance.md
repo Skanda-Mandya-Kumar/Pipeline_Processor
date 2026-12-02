@@ -1,0 +1,1 @@
+Cycles count active clocks through the terminating WB event. Retired excludes ECALL, EBREAK and faulting instructions. Stalls count load-use bubbles; flushes count resolved redirects. CPI=cycles/retired and IPC=retired/cycles. Run `bash scripts/test.sh | python3 scripts/cpi.py` to obtain measured simulation values. No measured values are asserted here.
