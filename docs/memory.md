@@ -1,0 +1,1 @@
+Instruction and data reads are combinational; data writes occur on rising clock edges using four byte strobes. Addresses are byte addresses. Misaligned halfword and word accesses fault. The sample Harvard RAM has 4 KiB per address space; out-of-range data reads return zero and writes are ignored. No external bus wait states are supported.
