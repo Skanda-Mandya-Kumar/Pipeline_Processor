@@ -1,0 +1,1 @@
+Install Icarus Verilog and GNU Make. Run `make test` from the root. For performance output run `bash scripts/test.sh | python3 scripts/cpi.py`. For a single test use `vvp build/pipeline +program=benchmarks/forward.hex +rd=3 +expected=11` after building.
