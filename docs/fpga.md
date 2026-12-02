@@ -1,0 +1,1 @@
+Target assumption: Digilent Nexys 4 DDR, XC7A100T-CSG324-1. Verify pin constraints against your board revision. From root run `vivado -mode batch -source fpga/build.tcl`. Program the resulting bitstream only after checking timing and DRC. Switch reset high then low; LED15 indicates halt, LED14 fault, remaining LEDs retired count. Physical board testing has not been performed.
