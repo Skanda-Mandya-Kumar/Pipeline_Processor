@@ -1,0 +1,1 @@
+EX/MEM has priority over MEM/WB for matching nonzero destinations. Loads cannot forward from EX/MEM; a dependent instruction holds PC and IF/ID for one cycle while ID/EX receives a bubble. Taken branches and jumps resolve in EX and invalidate younger instructions. Redirects take priority over stalls.
