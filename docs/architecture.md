@@ -1,0 +1,1 @@
+IF fetches from instruction ROM; ID decodes and reads registers; EX forwards operands and computes ALU, branch and address results; MEM performs byte-enabled memory accesses; WB commits register results. Valid bits distinguish bubbles from instructions. Separate instruction and data interfaces avoid structural memory hazards.
